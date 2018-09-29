@@ -39,3 +39,5 @@ Now calculate accuracy score for linear kernel using "accuracy_score(prediction,
 By this method " rmodel.fit(train_x1, train_y1) " we fit the data into abc kernel.
 By this method  "pred=lmodel.predict(test_x1)" we are going to predict the test data for abc kernel.
 #calculate accuracy for rbc kernel model using the function accuracy_score(pred, test_y1).
+![ice 6](svm_rbf)
+
