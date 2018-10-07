@@ -4,6 +4,10 @@ Program 1:
 
 ### Implementing Naïve Bayes method using scikit-learn library
 
+
+
+**Youtube link**: https://youtu.be/AvVemBf75RA
+
 Here we are importing libraries and methods from sklearn like datasets, metrics , svm, naive_bayes sklearn.model_selection.
 By importing GaussianNB we are implementing naive_bayes.
 "irisdatasets=datasets.load_iris()" using this command we are loading data set.
